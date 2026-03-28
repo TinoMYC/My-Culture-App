@@ -1,0 +1,102 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #FFFDEF;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Info cards ────────────────────────────────────────────────────────────── */
+/* position:fixed so they sit above the scaled #stage transform                 */
+
+.info-card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 260px;
+  background: #0d0d0d;
+  border-radius: 16px;
+  padding: 44px 20px 24px;
+  color: #fff;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0;
+}
+
+.card-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 6px;
+  font-family: inherit;
+}
+.card-close-btn:hover {
+  color: #fff;
+}
+
+.ic-logo-wrap {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.ic-logo {
+  height: 22px;
+  max-width: 80px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.yt-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+.yt-red {
+  color: #ff0000;
+}
+.ic-type {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.ic-title {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.ic-artist {
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 16px;
+}
+.ic-desc {
+  font-size: 12px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.45);
+  line-height: 1.6;
+  font-style: italic;
+}
